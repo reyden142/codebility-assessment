@@ -1,0 +1,32 @@
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px;
+}
+
+.backLink {
+    color: #888;
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+.backLink:hover {
+    text-decoration: underline;
+}
+
+.title {
+    font-size: 40px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.date {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.content {
+    line-height: 1.8;
+    font-size: 18px;
+}
